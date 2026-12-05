@@ -1,8 +1,5 @@
 # Multithreaded TCP Server in Java (Lab 5)
 
-![Java](https://img.shields.io/badge/Java-JDK%208%2B-orange.svg)
-![Topic](https://img.shields.io/badge/Networks-TCP%20Sockets%20%26%20Concurrency-blue.svg)
-
 A progressive implementation of concurrent TCP echo servers in Java, moving from basic thread lifecycle experiments to a **thread-per-client** server, thread-safe shared state using `AtomicInteger`, and a scalable **fixed thread pool** (`ExecutorService`) architecture with graceful shutdown and load benchmarking.
 
 ---
